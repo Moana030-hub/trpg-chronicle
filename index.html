@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#183b3a">
+  <title>異世界的旅程｜冒險者編年史</title>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="visual.css">
+  <link rel="stylesheet" href="pudding.css">
+  <link rel="stylesheet" href="entrance.css">
+  <link rel="stylesheet" href="refinements.css">
+  <link rel="stylesheet" href="typography.css">
+  <link rel="stylesheet" href="character-pages.css">
+  <link rel="stylesheet" href="character-sheets.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳至內容</a>
+  <header>
+    <a class="brand" href="#gates"><svg class="brand-crest" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="15" stroke-dasharray="1 4"/><path d="m24 1 5 18 18 5-18 5-5 18-5-18L1 24l18-5Z"/><path d="m24 8 3 13-3 3-3-3Zm0 16 3 3-3 13-3-13Z" fill="currentColor"/></svg><span class="brand-wordmark"><span class="brand-title">異世界的旅程</span><small lang="en">An Adventurer’s Chronicle</small></span></a>
+    <button id="menu" aria-expanded="false" aria-controls="nav">導覽 ☰</button>
+    <nav id="nav" aria-label="主要導覽"></nav>
+    <button id="font" aria-label="調整字級">字級 A＋</button>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer>五位同行者，一本仍待書寫的編年史。<br><small>D&D 2024 / 5.5E · 施特拉德的詛咒 · DM Albert</small></footer>
+  <dialog id="seal" aria-labelledby="seal-title">
+    <form id="ritual">
+      <button type="button" id="close" class="close" aria-label="關閉">✕</button>
+      <p class="eyebrow">THE SEAL OF DESTINY</p>
+      <div id="seal-emblem" aria-hidden="true"></div>
+      <h2 id="seal-title">命運的封印</h2>
+      <label for="phrase">說出密語，開啟你的冒險。</label>
+      <input id="phrase" type="text" inputmode="text" lang="zh-Hant-TW" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="在此寫下你的密語……" aria-describedby="error" required>
+      <p id="error" role="status"></p>
+      <div class="seal-action">
+        <button type="submit" class="primary seal-unlock">
+          <svg class="seal-mark" viewBox="0 0 160 160" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+            <circle cx="80" cy="80" r="73" stroke-width="1.5"/>
+            <circle cx="80" cy="80" r="64" stroke-dasharray="2 10" stroke-width="3"/>
+            <path d="M80 17 135 112H25ZM80 143 25 48h110Z" stroke-width="1.2"/>
+            <circle cx="80" cy="80" r="45"/>
+            <path d="M80 2v10m0 136v10M2 80h10m136 0h10" stroke-width="2"/>
+            <path d="m80 6 3 4-3 4-3-4ZM80 146l3 4-3 4-3-4ZM6 80l4-3 4 3-4 3Zm140 0 4-3 4 3-4 3Z" fill="currentColor"/>
+          </svg>
+          <span class="seal-unlock-label">解除封印</span>
+        </button>
+      </div>
+    </form>
+  </dialog>
+  <script id="site-data" type="application/json" src="data.json"></script>
+  <script src="data.js"></script>
+  <script src="sheet-template.js"></script>
+  <script src="character-sheets.js"></script>
+  <script src="app.js"></script>
+  <script src="pudding.js"></script>
+</body>
+</html>
+
+
