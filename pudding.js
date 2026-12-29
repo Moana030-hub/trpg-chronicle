@@ -1,7 +1,7 @@
 /* Local navigation companion. No accounts, network calls, or generated chat. */
 (() => {
   const moods = {
-    welcome: {label:'揮手迎接',title:'布丁陪你翻開下一頁',text:'嗨，冒險者！想去哪裡看看呢？'},
+    welcome: {label:'揮手迎接',title:'奧瑞莉絲陪你翻開下一頁',text:'嗨，冒險者！想去哪裡看看呢？'},
     reading: {label:'認真閱讀',title:'一起翻閱冒險的書頁',text:'從冒險速覽到完整故事，慢慢讀就好，我陪著你。'},
     maps: {label:'研究路線',title:'下一站，想去哪裡？',text:'一起看看已知的地點與探索紀錄吧。還沒走過的地方，就留給未來的旅程。'},
     inventory: {label:'清點物資',title:'把行囊整理妥當',text:'每一次獲得、分配與使用，都值得記清楚。準備好了再出發！'},
@@ -19,11 +19,11 @@
   let currentId = stateForRoute();
   const root = document.createElement('aside');
   root.className = 'pudding-guide';
-  root.setAttribute('aria-label', '布丁導覽仙子');
+  root.setAttribute('aria-label', '金翼守書靈奧瑞莉絲');
   root.innerHTML = `<section id="pudding-panel" class="pudding-panel" aria-labelledby="pudding-title" hidden>
-    <button type="button" class="pudding-close" aria-label="關閉布丁導覽">✕</button>
+    <button type="button" class="pudding-close" aria-label="關閉奧瑞莉絲的指引">✕</button>
     <p class="eyebrow">YOUR LITTLE STORYKEEPER</p>
-    <h2 id="pudding-title">布丁帶你翻開下一頁</h2>
+    <h2 id="pudding-title">奧瑞莉絲帶你翻開下一頁</h2>
     <p id="pudding-message">嗨，冒險者！想去哪裡看看呢？</p>
     <p id="pudding-mood" class="pudding-mood"></p>
     <div class="pudding-links">
@@ -38,14 +38,14 @@
     </div>
     <p class="pudding-note">每段故事，都值得好好收藏。</p>
   </section>
-  <button type="button" id="pudding-toggle" class="pudding-toggle" aria-expanded="false" aria-controls="pudding-panel" aria-label="開啟布丁導覽">
+  <button type="button" id="pudding-toggle" class="pudding-toggle" aria-expanded="false" aria-controls="pudding-panel" aria-label="開啟奧瑞莉絲的指引">
     <span class="pudding-art">
       <span class="pudding-glow" aria-hidden="true"></span>
       <img src="${asset(currentId)}" alt="" width="128" height="128" decoding="async">
       <span class="pudding-dust" aria-hidden="true">${dust}</span>
       <span class="pudding-burst" aria-hidden="true">${dust}</span>
     </span>
-    <span class="pudding-caption">布丁帶路 <span aria-hidden="true">✧</span></span>
+    <span class="pudding-caption">奧瑞莉絲引路 <span aria-hidden="true">✧</span></span>
   </button>`;
   document.body.append(root);
   const toggle = root.querySelector('#pudding-toggle');
@@ -98,7 +98,7 @@
   document.addEventListener('visibilitychange', syncMotion);
   syncMotion();
   function labelToggle() {
-    toggle.setAttribute('aria-label', `${panel.hidden ? '開啟' : '關閉'}布丁導覽（${moods[currentId].label}）`);
+    toggle.setAttribute('aria-label', `${panel.hidden ? '開啟' : '關閉'}奧瑞莉絲的指引（${moods[currentId].label}）`);
   }
   function updateContext() {
     const next = stateForRoute();
@@ -109,7 +109,7 @@
     root.setAttribute('data-pose', currentId);
     title.textContent = moods[currentId].title;
     message.textContent = moods[currentId].text;
-    mood.textContent = `布丁正在：${moods[currentId].label}`;
+    mood.textContent = `奧瑞莉絲正在：${moods[currentId].label}`;
     labelToggle();
   }
   // Download only the current pose, animate only after it actually arrives.

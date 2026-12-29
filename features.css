@@ -1,0 +1,107 @@
+/* 2026-12 重做功能的樣式：沿用羊皮紙與墨棕色系。 */
+.section-title{font-size:1.5rem;margin:2.5rem 0 1rem;padding-bottom:.4rem;border-bottom:1px solid #b99a6288}
+
+/* 團錄小標與重點標註 */
+.session-text .story-heading{font-size:1.2rem;margin:2.2rem 0 .6rem;color:#5b3a1e;letter-spacing:.06em}
+.session-text .story-heading:first-child{margin-top:.5rem}
+.session-text .story-heading:before{content:'✦ ';color:#b99a62;font-style:normal}
+.session-text em{color:#4a3420}
+.session-text u{text-decoration-color:#b0853f;text-decoration-thickness:2px;text-underline-offset:4px}
+.source-note{margin-top:2rem;font-size:.85rem;color:#7a6a58;font-style:italic;text-align:right}
+
+/* 章節標籤 */
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:.8rem 0 0}
+.chips-label{font-size:.8rem;color:#785627;margin-right:.2rem}
+.chapter-chip{display:inline-block;white-space:nowrap;padding:.15rem .7rem;border:1px solid #b99a62;border-radius:999px;font-size:.82rem;text-decoration:none;color:#5b3a1e;background:#fbf1da;min-height:32px;line-height:1.9}
+.chapter-chip:hover{background:#f0dcb4}
+
+/* NPC */
+.npc-grid,.award-grid{display:grid;gap:1.25rem;grid-template-columns:1fr}
+.npc-card h3{font-size:1.35rem;margin:.2rem 0 .5rem}
+.npc-identity{font-style:italic;color:#4a3420}
+.npc-portrait{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px 14px 6px 10px;margin-bottom:.75rem;background:#efe2c6}
+
+/* 物資帳本 */
+.ledger-session h3{font-size:1.1rem;color:#5b3a1e;margin:1.5rem 0 .5rem}
+.ledger{list-style:none;padding:0;margin:0;border-left:2px solid #b99a62}
+.ledger li{display:grid;grid-template-columns:auto 1fr;gap:.2rem .8rem;padding:.7rem 0 .7rem 1rem;border-bottom:1px dashed #b99a6266;position:relative}
+.ledger li:before{content:'';position:absolute;left:-6px;top:1.15rem;width:10px;height:10px;border-radius:50%;background:#b99a62}
+.ledger-action{grid-row:span 2;align-self:start;font-size:.8rem;padding:.1rem .55rem;border-radius:3px;background:#e9d8b4;color:#4a3420;white-space:nowrap}
+.ledger-action[data-kind=gain]{background:#d7e6c4;color:#2f4a22}
+.ledger-action[data-kind=move]{background:#d6e1ec;color:#253f57}
+.ledger-action[data-kind=use]{background:#f0d9c4;color:#6a3a16}
+.ledger-action[data-kind=sell],.ledger-action[data-kind=lose]{background:#ecd0d4;color:#6b2633}
+.ledger-item{font-weight:700}
+.ledger-flow{color:#66584b;font-size:.92rem}
+.ledger-note{grid-column:2;font-size:.88rem;color:#66584b}
+
+/* 名人堂 */
+.hall-board{background:#fbf3e4}
+.award-session{margin-bottom:1rem}
+.award-card{padding-top:2.4rem}
+.award-card h3{font-size:1.3rem;margin:.2rem 0 .4rem}
+.award-badge{position:absolute;top:-.8rem;left:1.2rem;padding:.25rem .9rem;background:#713747;color:#f8ecd2;border-radius:3px 12px 3px 12px;font-size:.9rem;letter-spacing:.08em;box-shadow:0 3px 8px #59402433}
+.award-card[data-person=muxin] .award-badge{background:#5f6670}
+.award-card[data-person=keyu] .award-badge{background:#6a5a8f}
+.award-card[data-person=dongdong] .award-badge{background:#8a4f78}
+.award-card[data-person=haiyaku] .award-badge{background:#10098f}
+.award-card[data-person=albert] .award-badge{background:#c25f00}
+
+/* DM 頁 */
+.dm-entry{padding:1rem 0;border-bottom:1px dashed #b99a6288}
+.dm-entry h3{margin:.3rem 0}
+.lore-cat{font-size:1.1rem;color:#5b3a1e;margin:1.5rem 0 .5rem}
+.lore-entry{margin:.5rem 0}
+.lore-entry summary small{color:#7a6a58;margin-left:.5rem}
+
+/* 探索地圖 */
+.atlas-wrap{display:grid;gap:1rem;grid-template-columns:1fr}
+.atlas{width:100%;height:auto;border:3px double #b99a62;border-radius:6px;background:#e9d3a4;box-shadow:0 6px 20px #59402422}
+.atlas-ink{fill:#1d1611;opacity:.92}
+.atlas-pin{cursor:pointer}
+.atlas-pin circle{fill:#713747;stroke:#f6e7c6;stroke-width:3}
+.atlas-pin text{font-size:22px;fill:#3a2716;paint-order:stroke;stroke:#f6e7c6;stroke-width:5px;font-family:inherit}
+.atlas-pin:hover circle,.atlas-pin:focus circle{fill:#b0853f}
+.atlas-pin:focus{outline:none}
+.atlas-pin:focus-visible circle{stroke:#183b3a;stroke-width:5}
+.atlas-card{padding:1.25rem;border:1px solid #b99a62;border-radius:6px;background:#fbf3e4}
+.atlas-card h3{margin:.2rem 0 .5rem}
+
+@media(min-width:760px){
+ .npc-grid,.award-grid{grid-template-columns:repeat(2,1fr)}
+ .atlas-wrap{grid-template-columns:2fr 1fr;align-items:start}
+ .atlas-card{position:sticky;top:1rem}
+}
+@media(min-width:1100px){.npc-grid,.award-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* 物資卡片 */
+.item-grid{display:grid;gap:1rem;grid-template-columns:1fr}
+.item-card{background:linear-gradient(120deg,#fffaf0,#f3e6c8);border:1px solid #c9ad78;border-left:5px solid var(--accent,#7a5a24);border-radius:6px 16px 6px 6px;padding:1rem 1.1rem;box-shadow:0 3px 10px #59402414}
+.item-head{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem}
+.item-head h3{margin:0;font-size:1.15rem}
+.item-qty{flex:none;font-weight:700;color:var(--accent,#7a5a24);background:var(--accent-soft,#f1e5c9);border-radius:999px;padding:0 .7rem}
+.item-holder{display:flex;align-items:center;gap:.35rem;margin:.4rem 0 .2rem;color:var(--ink-soft,#5a4a3b);font-weight:700}
+.item-holder .icon{width:1.2em;height:1.2em}
+.item-note{margin:0;font-size:.92rem;color:#66584b}
+@media(min-width:760px){.item-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.item-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* 累計排行 */
+.board{list-style:none;margin:0;padding:0;counter-reset:rank}
+.board-row{display:grid;grid-template-columns:2.2rem 1fr auto;grid-template-areas:"rank name total" "rank chips chips";gap:.2rem .6rem;align-items:center;padding:.8rem 0;border-bottom:1px dashed #b99a6288;counter-increment:rank}
+.board-row:before{content:counter(rank);grid-area:rank;width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;background:var(--accent,#6a3a6e);color:#fff6e6;font-weight:700}
+.board-name{grid-area:name;font-weight:700;font-size:1.1rem}
+.board-total{grid-area:total;font-weight:700;color:var(--accent,#6a3a6e)}
+.board-total:after{content:' 項'}
+.board-chips{grid-area:chips;display:flex;flex-wrap:wrap;gap:.35rem}
+.board-chip{display:inline-flex;align-items:center;gap:.25rem;font-size:.85rem;padding:.1rem .6rem;border-radius:999px;background:var(--accent-soft,#eee0ef);color:var(--ink,#2b221b)}
+.board-chip .icon{width:1.05em;height:1.05em}
+
+/* 名人堂：得獎角色的 Q 版 */
+.award-chibi{position:absolute;top:-1.6rem;right:.4rem;width:110px;height:110px;object-fit:contain;filter:drop-shadow(0 4px 6px #59402433);pointer-events:none}
+.award-card h3,.award-card>p{padding-right:96px}
+@media(max-width:759px){.award-chibi{width:92px;height:92px;top:-1.2rem}.award-card h3,.award-card>p{padding-right:78px}}
+
+/* 金框徽章圖：本身有框，外層不再加底色和邊框 */
+.member-symbol:has(.member-emblem-art){background:none;border:0;box-shadow:none}
+.member-symbol .member-emblem-art{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 2px 3px #3b28143d)}
