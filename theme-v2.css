@@ -70,3 +70,30 @@ body:after{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;backg
  .pudding-annotation img{width:84px;height:84px}
  .version-switch button{flex:1}
 }
+
+/* 2026-12-29 第 8 版 */
+/* 進門前：只看得到命運之門，導覽收起來 */
+:root[data-locked=true] header nav,:root[data-locked=true] #menu{display:none!important}
+.lobby-welcome{text-align:center;font-size:1.15rem;margin:1rem auto 0;max-width:40rem}
+.lobby-welcome .text-link{margin-left:.5rem;white-space:nowrap;color:#f5dca3;text-decoration-color:#f5dca380}
+.lobby-welcome .text-link:hover{color:#fff3d1}
+
+/* 互動光影：滑鼠移到哪裡，那裡就亮一點（只在有滑鼠的裝置） */
+.cursor-light{position:fixed;inset:0;pointer-events:none;z-index:50;opacity:0;transition:opacity .4s;background:radial-gradient(circle 280px at var(--mx,50%) var(--my,50%),rgba(255,210,130,.3),rgba(255,190,110,.12) 42%,transparent 72%);mix-blend-mode:screen}
+.cursor-light::after{content:'';position:absolute;inset:0;background:radial-gradient(circle 240px at var(--mx,50%) var(--my,50%),rgba(240,170,80,.22),rgba(240,180,100,.08) 45%,transparent 70%);mix-blend-mode:multiply}
+.cursor-light.on{opacity:1}
+@media (hover:none),(pointer:coarse){.cursor-light{display:none}}
+
+/* 字級：整體放大一級，小字不低於 .95rem */
+:root{font-size:18px}
+@media(min-width:760px){:root{font-size:19px}}
+.subtitle,.entry-page .subtitle{font-size:1.3rem}
+summary{font-size:1.2rem}
+h3{font-size:clamp(1.25rem,3.8vw,1.5rem)}
+.muted,.label,small,td small{font-size:.95rem}
+.eyebrow{font-size:.88rem}
+td,th{font-size:1rem}
+.quick-card small,.chapter-index summary small,.profile-cover-tab,.profile-cover-footer small,.bookmark-indicator,.chapter-bookmark,.bookmark-status{font-size:.9rem}
+.chapter-index a,.chapter-ribbon,.journal-date{font-size:.95rem}
+header nav a{font-size:1rem}
+.pudding-annotation span,.ability-group summary span{font-size:.88rem}

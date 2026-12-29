@@ -921,7 +921,7 @@ window.CHRONICLE_DATA = {
       "target": "maps",
       "character": {
         "name": "艾芙琳．幻影",
-        "race": "寶石龍裔－水晶（暫讀）",
+        "race": "寶石龍裔－水晶",
         "class": "術士",
         "height": "185 cm",
         "appearance": null,
@@ -930,7 +930,7 @@ window.CHRONICLE_DATA = {
           {
             "id": "provided-reference",
             "label": "角色形象參考",
-            "src": "assets/characters/keyu-provided-portrait-v1.jpg",
+            "src": "assets/characters/keyu-cutout-v1.png",
             "alt": "艾芙琳．幻影的使用者提供角色形象參考圖"
           }
         ],
@@ -1035,7 +1035,7 @@ window.CHRONICLE_DATA = {
                 "簡易武器",
                 "易容工具"
               ],
-              "race": "寶石龍裔－水晶（暫讀）",
+              "race": "寶石龍裔－水晶",
               "subclass": null,
               "abilities": {
                 "strength": {
@@ -1384,7 +1384,7 @@ window.CHRONICLE_DATA = {
                 {
                   "id": "provided-reference",
                   "label": "角色形象參考",
-                  "src": "assets/characters/keyu-provided-portrait-v1.jpg",
+                  "src": "assets/characters/keyu-cutout-v1.png",
                   "alt": "艾芙琳．幻影的使用者提供角色形象參考圖"
                 }
               ]
